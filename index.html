@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدث العربية - مدرسة جيمس ميلينيوم الشارقة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Lateef&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8B4513;
+            --primary-light: #A0522D;
+            --secondary: #DAA520;
+            --secondary-light: #F4A460;
+            --accent: #8B0000;
+            --light: #FDF5E6;
+            --dark: #2F4F4F;
+            --success: #228B22;
+            --info: #4682B4;
+            --warning: #FF8C00;
+            --danger: #B22222;
+            --gray: #696969;
+            --gray-light: #D3D3D3;
+            --white: #FFFFFF;
+            --border-radius: 8px;
+            --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Amiri', 'Scheherazade New', 'Lateef', serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #F5F5DC 0%, #FFF8DC 100%);
+            color: var(--dark);
+            line-height: 1.8;
+            min-height: 100vh;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" opacity="0.03"><path fill="%238B4513" d="M50,5L60,35H90L65,55L75,85L50,65L25,85L35,55L10,35H40Z"/></svg>');
+        }
+
+        header {
+            background: linear-gradient(120deg, var(--primary), #654321);
+            color: var(--light);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+            border-bottom: 8px solid var(--secondary);
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path fill="%23DAA520" d="M50,5L60,35H90L65,55L75,85L50,65L25,85L35,55L10,35H40Z"/></svg>');
+            background-size: 150px;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .school-name {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            color: var(--light);
+            font-family: 'Scheherazade New', serif;
+        }
+
+        .course-title {
+            font-size: 1.8rem;
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 0.7rem 2rem;
+            border-radius: 50px;
+            margin: 1rem 0;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            font-family: 'Lateef', serif;
+        }
+
+        .designer-name {
+            font-size: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .designer-name .shady {
+            font-weight: bold;
+            background: linear-gradient(45deg, #DAA520, #F4A460, #FFD700, #CD853F);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 1.6rem;
+        }
+
+        .do-now-section {
+            background: linear-gradient(135deg, #8B4513, #A0522D);
+            color: var(--light);
+            padding: 2.5rem;
+            text-align: center;
+            margin: 2rem auto;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            max-width: 900px;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--secondary);
+        }
+
+        .do-now-section::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+            animation: pulse 4s infinite;
+        }
+
+        .do-now-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(45deg, #FFD700, #F4A460);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-family: 'Scheherazade New', serif;
+        }
+
+        .speak-arabic {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .arabic-text {
+            background: linear-gradient(45deg, #228B22, #32CD32);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            border: 2px solid rgba(255,255,255,0.3);
+            font-family: 'Amiri', serif;
+        }
+
+        .english-text {
+            background: linear-gradient(45deg, #4682B4, #87CEEB);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .search-box {
+            background: var(--light);
+            border-radius: 50px;
+            padding: 1rem 1.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            max-width: 500px;
+            margin: 0 auto 2rem;
+            transition: var(--transition);
+            border: 1px solid var(--gray-light);
+        }
+
+        .search-box:focus-within {
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transform: translateY(-2px);
+            border-color: var(--primary);
+        }
+
+        .search-box input {
+            border: none;
+            outline: none;
+            flex: 1;
+            padding: 0.5rem;
+            font-size: 1.1rem;
+            background: transparent;
+            font-family: 'Lateef', serif;
+        }
+
+        .search-box i {
+            color: var(--primary);
+            margin-left: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .topic-card {
+            background: var(--light);
+            border-radius: var(--border-radius);
+            padding: 1.8rem 1.2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 180px;
+            border: 1px solid var(--gray-light);
+        }
+
+        .topic-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        .topic-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary);
+        }
+
+        .topic-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .topic-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            text-align: center;
+            font-family: 'Amiri', serif;
+        }
+
+        .topic-name-en {
+            font-size: 1.1rem;
+            color: var(--gray);
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 0.5rem;
+            border-top: 1px solid var(--gray-light);
+            padding-top: 0.5rem;
+            width: 100%;
+        }
+
+        .content-section {
+            background: var(--light);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 2rem;
+            margin-top: 2rem;
+            display: none;
+            animation: fadeIn 0.5s ease;
+            border: 1px solid var(--gray-light);
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--gray-light);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--primary);
+            font-weight: 700;
+            font-family: 'Amiri', serif;
+        }
+
+        .section-title-en {
+            font-size: 1.4rem;
+            color: var(--gray);
+            margin-top: 0.5rem;
+            font-weight: 600;
+        }
+
+        .back-button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: var(--transition);
+            font-family: 'Lateef', serif;
+            font-size: 1.1rem;
+        }
+
+        .back-button:hover {
+            background: var(--primary-light);
+            transform: scale(1.05);
+        }
+
+        .sentences-container {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .sentence-card {
+            background: #FAF0E6;
+            border-radius: 10px;
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            transition: var(--transition);
+            border-right: 4px solid var(--primary);
+            position: relative;
+            border: 1px solid var(--gray-light);
+        }
+
+        .sentence-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+        }
+
+        .sentence-card:hover {
+            background: #F5E6D3;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .arabic-sentence {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--dark);
+            text-align: right;
+            line-height: 1.5;
+            font-family: 'Amiri', serif;
+        }
+
+        .english-translation {
+            font-size: 1.2rem;
+            color: var(--gray);
+            font-style: italic;
+            border-right: 3px solid var(--secondary);
+            padding-right: 1rem;
+            line-height: 1.5;
+        }
+
+        .audio-controls {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .audio-button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.3rem;
+            border-radius: 50px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+            font-weight: 600;
+            font-family: 'Lateef', serif;
+            font-size: 1.1rem;
+        }
+
+        .audio-button:hover {
+            background: var(--primary-light);
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .audio-button.playing {
+            background: var(--success);
+        }
+
+        .repeat-button {
+            background: var(--secondary);
+        }
+
+        .repeat-button:hover {
+            background: var(--secondary-light);
+        }
+
+        .footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            border-top: 8px solid var(--secondary);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .school-info {
+            margin: 1rem 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-family: 'Lateef', serif;
+        }
+
+        .language-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: var(--transition);
+            font-family: 'Lateef', serif;
+        }
+
+        .language-toggle:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* إخفاء العناصر عند تبديل اللغة */
+        .hide-ar { display: none !important; }
+        .hide-en { display: none !important; }
+        
+        /* تصميم جديد لبطاقات المواضيع */
+        .topic-card.bilingual .topic-name,
+        .topic-card.bilingual .topic-name-en {
+            display: block !important;
+        }
+        
+        .topic-card.bilingual .topic-name-en {
+            margin-top: 0.3rem;
+            font-size: 1rem;
+            color: var(--gray);
+            opacity: 0.9;
+        }
+
+        /* تصميم متجاوب */
+        @media (max-width: 768px) {
+            .school-name { font-size: 2.2rem; }
+            .do-now-title { font-size: 2.5rem; }
+            .speak-arabic { font-size: 1.8rem; flex-direction: column; }
+            .topics-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+            .arabic-sentence { font-size: 1.5rem; }
+            .audio-controls { flex-direction: column; }
+            .audio-button, .repeat-button { width: 100%; justify-content: center; }
+            .topic-card { min-height: 160px; padding: 1.5rem 1rem; }
+            .topic-name { font-size: 1.3rem; }
+            .topic-name-en { font-size: 1rem; }
+            .section-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+            .back-button { align-self: flex-end; }
+        }
+
+        @media (max-width: 480px) {
+            .topics-grid { grid-template-columns: 1fr; }
+            .do-now-section { padding: 1.5rem; }
+            .do-now-title { font-size: 2rem; }
+            .speak-arabic { font-size: 1.5rem; }
+            .container { padding: 1rem; }
+            .content-section { padding: 1.5rem; }
+        }
+
+        .floating { animation: floating 3s ease-in-out infinite; }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.05); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 5px;
+            background: #e0e0e0;
+            border-radius: 5px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+            display: none;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            width: 0%;
+            transition: width 0.3s;
+        }
+
+        /* تحسينات لواجهة الأزرار أثناء التشغيل */
+        .audio-button.loading {
+            background: var(--warning);
+        }
+
+        .audio-button.loading i {
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .audio-button.error {
+            background: var(--danger);
+        }
+
+        .tts-status {
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            color: var(--gray);
+            display: none;
+        }
+
+        .tts-status.active {
+            display: block;
+            color: var(--success);
+        }
+
+        .tts-status.error {
+            display: block;
+            color: var(--danger);
+        }
+
+        /* زر الانتقال للموضوعات للجوال */
+        .scroll-to-topics {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            display: none;
+            transition: var(--transition);
+        }
+
+        .scroll-to-topics:hover {
+            background: var(--primary-light);
+            transform: scale(1.1);
+        }
+
+        /* تصميم خاص لموضوع حروف اللغة العربية */
+        .alphabet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .letter-card {
+            background: var(--light);
+            border-radius: 10px;
+            padding: 1.5rem 0.5rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100px;
+            border: 1px solid var(--gray-light);
+        }
+
+        .letter-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary);
+        }
+
+        .arabic-letter {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-family: 'Amiri', serif;
+        }
+
+        .letter-name {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        /* زر للعودة للأعلى */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            display: none;
+            transition: var(--transition);
+        }
+
+        .scroll-to-top:hover {
+            background: var(--secondary-light);
+            transform: scale(1.1);
+        }
+
+        /* تحسينات للجوال */
+        @media (max-width: 768px) {
+            .scroll-to-topics, .scroll-to-top {
+                bottom: 15px;
+                right: 15px;
+                padding: 0.8rem;
+            }
+            
+            .scroll-to-top {
+                bottom: 75px;
+            }
+            
+            .alphabet-grid {
+                grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+                gap: 0.8rem;
+            }
+            
+            .letter-card {
+                padding: 1rem 0.3rem;
+                min-height: 85px;
+            }
+            
+            .arabic-letter {
+                font-size: 2rem;
+            }
+        }
+
+        /* زخارف إضافية */
+        .arabesque {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            opacity: 0.05;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%238B4513" d="M50,0C22.4,0,0,22.4,0,50s22.4,50,50,50s50-22.4,50-50S77.6,0,50,0z M50,90c-22.1,0-40-17.9-40-40S27.9,10,50,10 s40,17.9,40,40S72.1,90,50,90z M50,30c-11,0-20,9-20,20s9,20,20,20s20-9,20-20S61,30,50,30z M50,60c-5.5,0-10-4.5-10-10 s4.5-10,10-10s10,4.5,10,10S55.5,60,50,60z"/></svg>');
+            background-repeat: no-repeat;
+            z-index: 0;
+        }
+
+        .arabesque-top-left {
+            top: 20px;
+            left: 20px;
+        }
+
+        .arabesque-top-right {
+            top: 20px;
+            right: 20px;
+            transform: scaleX(-1);
+        }
+
+        .arabesque-bottom-left {
+            bottom: 20px;
+            left: 20px;
+            transform: scaleY(-1);
+        }
+
+        .arabesque-bottom-right {
+            bottom: 20px;
+            right: 20px;
+            transform: scale(-1, -1);
+        }
+
+        .page-border {
+            position: fixed;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        .border-top, .border-bottom {
+            left: 0;
+            right: 0;
+            height: 15px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--primary));
+        }
+
+        .border-top {
+            top: 0;
+        }
+
+        .border-bottom {
+            bottom: 0;
+        }
+
+        .border-left, .border-right {
+            top: 0;
+            bottom: 0;
+            width: 15px;
+            background: linear-gradient(180deg, var(--primary), var(--secondary), var(--primary));
+        }
+
+        .border-left {
+            left: 0;
+        }
+
+        .border-right {
+            right: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- حدود الصفحة -->
+    <div class="page-border border-top"></div>
+    <div class="page-border border-bottom"></div>
+    <div class="page-border border-left"></div>
+    <div class="page-border border-right"></div>
+
+    <!-- زخارف أرابيسك -->
+    <div class="arabesque arabesque-top-left"></div>
+    <div class="arabesque arabesque-top-right"></div>
+    <div class="arabesque arabesque-bottom-left"></div>
+    <div class="arabesque arabesque-bottom-right"></div>
+
+    <header>
+        <button class="language-toggle" id="languageToggle"><i class="fas fa-language"></i> English</button>
+        <div class="header-content">
+            <div class="school-name">GEMS Millennium School - Sharjah</div>
+            <div class="course-title">تحدث العربية في مدرسة جيمس ميلينيوم الشارقة</div>
+            <div class="designer-name">تصميم: <span class="shady">شـــادي</span> رويحي | Designer: <span class="shady">Shady Rowihy</span></div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="do-now-section">
+            <div class="do-now-title">DO NOW</div>
+            <div class="speak-arabic">
+                <span class="arabic-text">تَحَدَّثْ العَرَبِيَّة</span>
+                <span class="english-text">SPEAK ARABIC</span>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="ابحث عن موضوع أو جملة...">
+        </div>
+
+        <div class="topics-grid" id="topicsGrid">
+            <!-- سيتم إضافة بطاقات المواضيع هنا عبر JavaScript -->
+        </div>
+
+        <div class="content-section" id="contentSection">
+            <div class="section-header">
+                <div>
+                    <div class="section-title" id="sectionTitle">المواضيع</div>
+                    <div class="section-title-en" id="sectionTitleEn">Topics</div>
+                </div>
+                <button class="back-button" id="backButton">
+                    <i class="fas fa-arrow-right"></i> <span class="ar-text">العودة إلى المواضيع</span><span class="en-text hide-en">Back to Topics</span>
+                </button>
+            </div>
+            <div class="sentences-container" id="sentencesContainer">
+                <!-- سيتم إضافة الجمل هنا عبر JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="school-info">مدرسة جيمس ميلينيوم - الشارقة: مدرسة متميزة معتمدة من هيئة الشارقة للتعليم الخاص، تقدم تعليماً رفيع المستوى منذ عام 2010</div>
+            <div>© 2025 GEMS Millennium School - Sharjah. جميع الحقوق محفوظة</div>
+        </div>
+    </footer>
+
+    <!-- أزرار التمرير للجوال -->
+    <button class="scroll-to-topics" id="scrollToTopics" title="الانتقال إلى الموضوعات">
+        <i class="fas fa-arrow-down"></i>
+    </button>
+    
+    <button class="scroll-to-top" id="scrollToTop" title="العودة إلى الأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // قاعدة بيانات الموضوعات (50 موضوعاً)
+        const topics = [
+            {name: "حروف اللغة العربية", nameEn: "Arabic Letters", icon: "fas fa-language"},
+            {name: "التحية والتعارف", nameEn: "Greetings & Introduction", icon: "fas fa-handshake"},
+            {name: "العائلة والمنزل", nameEn: "Family & Home", icon: "fas fa-home"},
+            {name: "الأصدقاء والعلاقات", nameEn: "Friends & Relationships", icon: "fas fa-users"},
+            {name: "المدرسة والتعليم", nameEn: "School & Education", icon: "fas fa-graduation-cap"},
+            {name: "المواد الدراسية", nameEn: "School Subjects", icon: "fas fa-book-open"},
+            {name: "الأنشطة المدرسية", nameEn: "School Activities", icon: "fas fa-futbol"},
+            {name: "الألوان والأشكال", nameEn: "Colors & Shapes", icon: "fas fa-palette"},
+            {name: "الأرقام والحساب", nameEn: "Numbers & Counting", icon: "fas fa-sort-numeric-up"},
+            {name: "الوقت والتاريخ", nameEn: "Time & Date", icon: "fas fa-clock"},
+            {name: "الفصول والطقس", nameEn: "Seasons & Weather", icon: "fas fa-cloud-sun"},
+            {name: "أجزاء الجسم", nameEn: "Body Parts", icon: "fas fa-user"},
+            {name: "الصحة والعافية", nameEn: "Health & Wellness", icon: "fas fa-heartbeat"},
+            {name: "المشاعر والعواطف", nameEn: "Feelings & Emotions", icon: "fas fa-smile"},
+            {name: "وصف الأشخاص", nameEn: "Describing People", icon: "fas fa-user-circle"},
+            {name: "الملابس والأزياء", nameEn: "Clothes & Fashion", icon: "fas fa-tshirt"},
+            {name: "الطعام والشراب", nameEn: "Food & Drink", icon: "fas fa-utensils"},
+            {name: "الفواكه والخضروات", nameEn: "Fruits & Vegetables", icon: "fas fa-apple-alt"},
+            {name: "المطبخ والطبخ", nameEn: "Kitchen & Cooking", icon: "fas fa-utensil-spoon"},
+            {name: "المطاعم والمقاهي", nameEn: "Restaurants & Cafes", icon: "fas fa-coffee"},
+            {name: "التسوق والأسواق", nameEn: "Shopping & Markets", icon: "fas fa-shopping-bag"},
+            {name: "المال والمشتريات", nameEn: "Money & Purchases", icon: "fas fa-money-bill-wave"},
+            {name: "المنزل والأثاث", nameEn: "House & Furniture", icon: "fas fa-couch"},
+            {name: "الغرف والمساحات", nameEn: "Rooms & Spaces", icon: "fas fa-door-open"},
+            {name: "الأعمال المنزلية", nameEn: "Household Chores", icon: "fas fa-broom"},
+            {name: "المدينة والأماكن", nameEn: "City & Places", icon: "fas fa-city"},
+            {name: "الاتجاهات والمواقع", nameEn: "Directions & Locations", icon: "fas fa-map-signs"},
+            {name: "وسائل النقل", nameEn: "Transportation", icon: "fas fa-bus"},
+            {name: "السفر والسياحة", nameEn: "Travel & Tourism", icon: "fas fa-plane"},
+            {name: "الفنادق والإقامة", nameEn: "Hotels & Accommodation", icon: "fas fa-hotel"},
+            {name: "الهوايات والاهتمامات", nameEn: "Hobbies & Interests", icon: "fas fa-paint-brush"},
+            {name: "الرياضة واللياقة", nameEn: "Sports & Fitness", icon: "fas fa-running"},
+            {name: "الموسيقى والفنون", nameEn: "Music & Arts", icon: "fas fa-music"},
+            {name: "القراءة والكتب", nameEn: "Reading & Books", icon: "fas fa-book"},
+            {name: "الحيوانات والطبيعة", nameEn: "Animals & Nature", icon: "fas fa-paw"},
+            {name: "التكنولوجيا والإنترنت", nameEn: "Technology & Internet", icon: "fas fa-laptop"},
+            {name: "الهواتف والاتصالات", nameEn: "Phones & Communication", icon: "fas fa-mobile-alt"},
+            {name: "الوظائف والمهن", nameEn: "Jobs & Professions", icon: "fas fa-briefcase"},
+            {name: "العمل والمكتب", nameEn: "Work & Office", icon: "fas fa-desktop"},
+            {name: "الأعمال والتجارة", nameEn: "Business & Commerce", icon: "fas fa-chart-line"},
+            {name: "الصحة والطب", nameEn: "Health & Medicine", icon: "fas fa-stethoscope"},
+            {name: "المستشفى والعيادة", nameEn: "Hospital & Clinic", icon: "fas fa-hospital"},
+            {name: "الطوارئ والإسعافات", nameEn: "Emergency & First Aid", icon: "fas fa-ambulance"},
+            {name: "البيئة والطبيعة", nameEn: "Environment & Nature", icon: "fas fa-tree"},
+            {name: "العطلات والمناسبات", nameEn: "Holidays & Occasions", icon: "fas fa-gift"},
+            {name: "الدين والروحانيات", nameEn: "Religion & Spirituality", icon: "fas fa-pray"},
+            {name: "الثقافة والتقاليد", nameEn: "Culture & Traditions", icon: "fas fa-monument"},
+            {name: "الأخلاق والقيم", nameEn: "Morals & Values", icon: "fas fa-hands-helping"},
+            {name: "الآداب والتعاملات", nameEn: "Etiquette & Manners", icon: "fas fa-hand-holding-heart"},
+            {name: "التعبيرات الشائعة", nameEn: "Common Expressions", icon: "fas fa-comments"}
+        ];
+
+        // الحروف العربية مع طريقة النطق
+        const arabicAlphabet = [
+            {letter: "ا", name: "ألف", pronunciation: "Alif"},
+            {letter: "ب", name: "باء", pronunciation: "Baa"},
+            {letter: "ت", name: "تاء", pronunciation: "Taa"},
+            {letter: "ث", name: "ثاء", pronunciation: "Thaa"},
+            {letter: "ج", name: "جيم", pronunciation: "Jeem"},
+            {letter: "ح", name: "حاء", pronunciation: "Haa"},
+            {letter: "خ", name: "خاء", pronunciation: "Khaa"},
+            {letter: "د", name: "دال", pronunciation: "Dal"},
+            {letter: "ذ", name: "ذال", pronunciation: "Thal"},
+            {letter: "ر", name: "راء", pronunciation: "Raa"},
+            {letter: "ز", name: "زاي", pronunciation: "Zay"},
+            {letter: "س", name: "سين", pronunciation: "Seen"},
+            {letter: "ش", name: "شين", pronunciation: "Sheen"},
+            {letter: "ص", name: "صاد", pronunciation: "Sad"},
+            {letter: "ض", name: "ضاد", pronunciation: "Dad"},
+            {letter: "ط", name: "طاء", pronunciation: "Taa"},
+            {letter: "ظ", name: "ظاء", pronunciation: "Zaa"},
+            {letter: "ع", name: "عين", pronunciation: "Ayn"},
+            {letter: "غ", name: "غين", pronunciation: "Ghayn"},
+            {letter: "ف", name: "فاء", pronunciation: "Faa"},
+            {letter: "ق", name: "قاف", pronunciation: "Qaaf"},
+            {letter: "ك", name: "كاف", pronunciation: "Kaaf"},
+            {letter: "ل", name: "لام", pronunciation: "Laam"},
+            {letter: "م", name: "ميم", pronunciation: "Meem"},
+            {letter: "ن", name: "نون", pronunciation: "Noon"},
+            {letter: "ه", name: "هاء", pronunciation: "Haa"},
+            {letter: "و", name: "واو", pronunciation: "Waw"},
+            {letter: "ي", name: "ياء", pronunciation: "Yaa"}
+        ];
+
+        // قاعدة بيانات الجمل (7 جمل لكل موضوع)
+        const sentences = {
+            "حروف اللغة العربية": [], // سيتم ملؤها بالحروف
+            "التحية والتعارف": [
+                {ar: "السَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", en: "Peace, mercy, and blessings of God be upon you"},
+                {ar: "مَرْحَباً، كَيْفَ حَالُكَ اليَوْمَ؟", en: "Hello, how are you today?"},
+                {ar: "أَهْلاً وَسَهْلاً، تَشَرَّفْتُ بِلِقَائِكَ", en: "Welcome, it's a pleasure to meet you"},
+                {ar: "صَبَاحُ الخَيْرِ، أَتَمَنَّى لَكَ يَوْماً سَعِيداً", en: "Good morning, I wish you a happy day"},
+                {ar: "مَا هُوَ اسْمُكَ الكَرِيمُ؟", en: "What is your honorable name?"},
+                {ar: "اسْمِي أَحْمَدُ، وَأَنَا مِنْ مِصْرَ", en: "My name is Ahmed, and I'm from Egypt"},
+                {ar: "تَشَرَّفْتُ بِمَعْرِفَتِكَ، أَنَا سَعِيدٌ بِلِقَائِكَ", en: "Nice to meet you, I'm happy to meet you"}
+            ],
+            "العائلة والمنزل": [
+                {ar: "هَذِهِ عَائِلَتِي الصَّغِيرَةُ", en: "This is my small family"},
+                {ar: "أَبِي يَعْمَلُ طَبِيباً فِي المُسْتَشْفَى", en: "My father works as a doctor in the hospital"},
+                {ar: "أُمِّي مُعَلِّمَةٌ فِي مَدْرَسَةٍ ابْتِدَائِيَّةٍ", en: "My mother is a teacher in an elementary school"},
+                {ar: "لَدَيَّ أَخَوَانِ وَأُخْتٌ وَاحِدَةٌ", en: "I have two brothers and one sister"},
+                {ar: "جَدَّتِي تَعِيشُ مَعَنَا فِي البَيْتِ", en: "My grandmother lives with us in the house"},
+                {ar: "نَعِيشُ فِي شَقَّةٍ فِي الطَّابِقِ الثَّالِثِ", en: "We live in an apartment on the third floor"},
+                {ar: "هَلْ لَدَيْكَ أَيّ هِوَايَاتٍ مَعَ عَائِلَتِكَ؟", en: "Do you have any hobbies with your family?"}
+            ],
+            "الأصدقاء والعلاقات": [
+                {ar: "صَدِيقِي المُفَضَّلُ اسْمُهُ مُحَمَّدٌ", en: "My best friend's name is Mohammed"},
+                {ar: "نَقْضِي وَقْتاً مُمْتِعاً مَعاً", en: "We spend enjoyable time together"},
+                {ar: "نُسَاعِدُ بَعْضَنَا فِي الأَوْقَاتِ الصَّعْبَةِ", en: "We help each other in difficult times"},
+                {ar: "نَتَحَدَّثُ يَوْمِيّاً عَبْرَ الهَاتِفِ", en: "We talk daily on the phone"},
+                {ar: "نَذْهَبُ إِلَى السِّينَمَا مَعاً", en: "We go to the cinema together"},
+                {ar: "صَدِيقَتِي تَدْرُسُ فِي جَامِعَةِ الشَّارِقَةِ", en: "My friend studies at the University of Sharjah"},
+                {ar: "نَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ مَعاً", en: "We learn Arabic together"}
+            ],
+            "المدرسة والتعليم": [
+                {ar: "أَيْنَ يَقَعُ مَكْتَبُ المُدِيرِ؟", en: "Where is the principal's office located?"},
+                {ar: "هَلْ يُمْكِنُنِي اسْتِخْدَامُ المَكْتَبَةِ الآنَ؟", en: "Can I use the library now?"},
+                {ar: "كَمْ عَدَدُ الطُّلَّابِ فِي هَذَا الصَّفِّ؟", en: "How many students are in this class?"},
+                {ar: "مَادَّتِي المُفَضَّلَةُ هِيَ الرِّيَاضِيَّاتُ", en: "My favorite subject is Math"},
+                {ar: "هَلْ لَدَيْنَا حِصَّةُ عُلُومٍ اليَوْمَ؟", en: "Do we have a science class today?"},
+                {ar: "مَتَى يَبْدَأُ اليَوْمُ الدِّرَاسِيُّ؟", en: "When does the school day start?"},
+                {ar: "مَا هُوَ وَاجِبُنَا المَنْزِلِيُّ اليَوْمَ؟", en: "What is our homework today?"}
+            ],
+            "المواد الدراسية": [
+                {ar: "أُحِبُّ دَرْسَ اللُّغَةِ العَرَبِيَّةِ جِدّاً", en: "I really like Arabic language class"},
+                {ar: "الرِّيَاضِيَّاتُ مَادَّةٌ صَعْبَةٌ وُمُهِمَّةٌ", en: "Mathematics is a difficult and important subject"},
+                {ar: "نَدْرُسُ التَّارِيخَ العَرَبِيَّ فِي الفَصْلِ الثَّانِي", en: "We study Arab history in the second semester"},
+                {ar: "هَلْ تَفْهَمُ دَرْسَ العُلُومِ؟", en: "Do you understand the science lesson?"},
+                {ar: "أَحْتَاجُ مُسَاعَدَةً فِي مَادَّةِ الجُغْرَافِيَا", en: "I need help with geography"},
+                {ar: "اللُّغَةُ الإِنْجِلِيزِيَّةُ مُمْتَعَةٌ وَمُفِيدَةٌ", en: "English is enjoyable and useful"},
+                {ar: "نَتَعَلَّمُ القُرْآنَ الكَرِيمَ فِي مَدْرَسَتِنَا", en: "We learn the Holy Quran in our school"}
+            ],
+            "الأنشطة المدرسية": [
+                {ar: "هَلْ لَدَيْكَ مَوْهَبَةٌ فِي الرَّسْمِ؟", en: "Do you have a talent for drawing?"},
+                {ar: "سَأُشَارِكُ فِي المُسَابَقَةِ الثَّقَافِيَّةِ", en: "I will participate in the cultural competition"},
+                {ar: "مَتَى يَبْدَأُ تَدْرِيبُ فَرِيقِ كُرَةِ القَدَمِ؟", en: "When does the football team practice start?"},
+                {ar: "نُرِيدُ تَأْسِيسَ نَادٍ لِلدِّرَامَا", en: "We want to establish a drama club"},
+                {ar: "هَلْ يُمْكِنُنِي التَّطَوُّعُ فِي حَفْلِ التَّخَرُّجِ؟", en: "Can I volunteer for the graduation ceremony?"},
+                {ar: "نَقُومُ بِرِحْلَةٍ مَدْرَسِيَّةٍ كُلَّ سَنَةٍ", en: "We take a school trip every year"},
+                {ar: "أُحِبُّ المُشَارَكَةَ فِي الأَنْشِطَةِ الرِّيَاضِيَّةِ", en: "I like to participate in sports activities"}
+            ],
+            "الألوان والأشكال": [
+                {ar: "لَوْنِي المُفَضَّلُ هُوَ الأَزْرَقُ", en: "My favorite color is blue"},
+                {ar: "هَذِهِ السَّاعَةُ بِلَوْنٍ أَحْمَرَ جَمِيلٍ", en: "This watch is in a beautiful red color"},
+                {ar: "هَلْ تُحِبُّ اللَّوْنَ الأَصْفَرَ؟", en: "Do you like the color yellow?"},
+                {ar: "هَذَا المُكَعَّبُ أَزْرَقُ اللَّوْنِ", en: "This cube is blue in color"},
+                {ar: "المُسْتَطِيلُ أَطْوَلُ مِنَ المُرَبَّعِ", en: "The rectangle is longer than the square"},
+                {ar: "الدَّائِرَةُ لَيْسَ لَهَا زَوَايَا", en: "The circle has no corners"},
+                {ar: "هَلْ تَسْتَطِيعُ رَسْمَ مُثَلَّثٍ؟", en: "Can you draw a triangle?"}
+            ],
+            "الأرقام والحساب": [
+                {ar: "وَاحِد، اِثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة", en: "One, two, three, four, five"},
+                {ar: "سِتَّة، سَبْعَة، ثَمَانِيَة، تِسْعَة، عَشَرَة", en: "Six, seven, eight, nine, ten"},
+                {ar: "عِشْرُونَ، ثَلَاثُونَ، أَرْبَعُونَ، خَمْسُونَ", en: "Twenty, thirty, forty, fifty"},
+                {ar: "مِائَة، أَلْف، مِلْيُون", en: "Hundred, thousand, million"},
+                {ar: "خَمْسَةٌ وَسَبْعَةٌ يُسَاوِيَانِ اِثْنَيْ عَشَرَ", en: "Five and seven equal twelve"},
+                {ar: "ثَمَانِيَةٌ نَاقِصَ ثَلَاثَةٌ يُسَاوِي خَمْسَةً", en: "Eight minus three equals five"},
+                {ar: "أَرْبَعَةٌ ضَرْبَ سِتَّةٍ يُسَاوِي أَرْبَعَةً وَعِشْرِينَ", en: "Four times six equals twenty-four"}
+            ],
+            "الوقت والتاريخ": [
+                {ar: "كَمِ السَّاعَةُ الآنَ؟", en: "What time is it now?"},
+                {ar: "السَّاعَةُ الوَاحِدَةُ وَالنِّصْفُ", en: "It's one thirty"},
+                {ar: "اليَوْمُ هُوَ الأَحَدُ المُوَافِقُ 15 مَايُو", en: "Today is Sunday, May 15th"},
+                {ar: "مَتَى يَوْمُ مِيلَادِكَ؟", en: "When is your birthday?"},
+                {ar: "سَأَسَافِرُ بَعْدَ أُسْبُوعٍ مِنَ الآنَ", en: "I will travel a week from now"},
+                {ar: "قَابَلْتُهُ قَبْلَ شَهْرَيْنِ", en: "I met him two months ago"},
+                {ar: "العَامُ الجَدِيدُ يَبْدَأُ فِي أُولُ يَنَايِرَ", en: "The new year begins on January 1st"}
+            ],
+            "الفصول والطقس": [
+                {ar: "الفُصُولُ الأَرْبَعَةُ هِيَ: الرَّبِيع، الصَّيْف، الخَرِيف، الشِّتَاء", en: "The four seasons are: spring, summer, autumn, winter"},
+                {ar: "أُحِبُّ فَصْلَ الرَّبِيعِ لِأَنَّ الجَوَّ جَمِيلٌ", en: "I like spring because the weather is beautiful"},
+                {ar: "فِي الصَّيْفِ، تَكُونُ دَرَجَةُ الحَرَارَةِ مُرْتَفِعَةً جِدّاً", en: "In summer, the temperature is very high"},
+                {ar: "الطَّقْسُ مُشْمِسٌ وَدَافِئٌ اليَوْمَ", en: "The weather is sunny and warm today"},
+                {ar: "هَلْ سَتُمْطِرُ غَداً؟", en: "Is it going to rain tomorrow?"},
+                {ar: "الجَوُّ عَاصِفٌ وَبَارِدٌ هَذِهِ اللَّيْلَةَ", en: "It is windy and cold tonight"},
+                {ar: "فِي الشِّتَاءِ، نَلْبَسُ مَلَابِسَ ثَقِيلَةً", en: "In winter, we wear heavy clothes"}
+            ],
+            "أجزاء الجسم": [
+                {ar: "الرَّأْس، العَيْنَان، الأُذُنَان، الأَنْف، الفَم", en: "Head, eyes, ears, nose, mouth"},
+                {ar: "اليَدَان، الرِّجْلَان، القَلْب، المَعِدَة، الجِلْد", en: "Hands, legs, heart, stomach, skin"},
+                {ar: "أَشْعُرُ بِأَلَمٍ فِي رَأْسِي", en: "I feel pain in my head"},
+                {ar: "عَيْنَايَ مُتْعَبَتَانِ مِنَ القِرَاءَةِ", en: "My eyes are tired from reading"},
+                {ar: "يَجِبُ غَسْلُ اليَدَيْنِ قَبْلَ الأَكْلِ", en: "Hands should be washed before eating"},
+                {ar: "القَلْبُ يَضْخُّ الدَّمَ فِي الجَسَدِ", en: "The heart pumps blood in the body"},
+                {ar: "الجِلْدُ يُغَطِّي جَمِيعَ أَجْزَاءِ الجَسَدِ", en: "The skin covers all parts of the body"}
+            ],
+            "الصحة والعافية": [
+                {ar: "يَجِبُ أَنْ تَشْرَبَ المَاءَ بِكَثْرَةٍ", en: "You should drink plenty of water"},
+                {ar: "النَّوْمُ المُنْتَظَمُ مُهِمٌّ لِلصِّحَّةِ", en: "Regular sleep is important for health"},
+                {ar: "الغِذَاءُ الصِّحِّيُّ يَشْمَلُ الفَوَاكِهَ وَالخُضَرَاوَاتِ", en: "Healthy food includes fruits and vegetables"},
+                {ar: "المُشَاوَةُ اليَوْمِيَّةُ مُفِيدَةٌ لِلجَسَدِ", en: "Daily walking is beneficial for the body"},
+                {ar: "يَجِبُ تَجَنُّبُ الأَطْعِمَةِ السَّرِيعَةِ", en: "Fast food should be avoided"},
+                {ar: "الِاغْتِسَالُ اليَوْمِيُّ يُحَافِظُ عَلَى نَظَافَةِ الجَسَدِ", en: "Daily bathing maintains body cleanliness"},
+                {ar: "الرِّيَاضَةُ تَقَوِّي العَضَلَاتِ وَتُحَسِّنُ المِزَاجَ", en: "Exercise strengthens muscles and improves mood"}
+            ],
+            "المشاعر والعواطف": [
+                {ar: "أَنَا سَعِيدٌ جِدّاً اليَوْمَ", en: "I am very happy today"},
+                {ar: "لِمَاذَا تَبْدُو حَزِيناً؟", en: "Why do you look sad?"},
+                {ar: "أَشْعُرُ بِالتَّعَبِ وَالإِرْهَاقِ", en: "I feel tired and exhausted"},
+                {ar: "هُوَ غَاضِبٌ بِسَبَبِ خَسَارَةِ المُبَارَاةِ", en: "He is angry because of losing the match"},
+                {ar: "هِيَ مُتَحَمِّسَةٌ لِلسَّفَرِ الجَدِيدِ", en: "She is excited about the new trip"},
+                {ar: "أَخَافُ مِنَ الأَصْوَاتِ العَالِيَةِ", en: "I am afraid of loud sounds"},
+                {ar: "نَحْنُ فَخُورُونَ بِإِنْجَازَاتِ أَوْلَادِنَا", en: "We are proud of our children's achievements"}
+            ],
+            "وصف الأشخاص": [
+                {ar: "هُوَ طَوِيلُ القَامَةِ وَأَسْمَرُ اللَّوْنِ", en: "He is tall and dark-skinned"},
+                {ar: "هِيَ شَابَّةٌ جَمِيلَةٌ بِشَعْرٍ طَوِيلٍ", en: "She is a beautiful young woman with long hair"},
+                {ar: "لَدَيْهِ عَيْنَانِ زَرْقَاوَانِ جَمِيلَتَانِ", en: "He has beautiful blue eyes"},
+                {ar: "هِيَ نَشِيطَةٌ وَذَكِيَّةٌ", en: "She is active and intelligent"},
+                {ar: "هُوَ رَجُلٌ عَجُوزٌ طَيِّبُ القَلْبِ", en: "He is an old man with a kind heart"},
+                {ar: "لَدَيْهَا بَشَرَةٌ نَاعِمَةٌ وَصَوْتٌ رَقِيقٌ", en: "She has soft skin and a delicate voice"},
+                {ar: "هُوَ قَوِيُّ البُنْيَةِ وَيُحِبُّ الرِّيَاضَةَ", en: "He is strongly built and loves sports"}
+            ],
+            "الملابس والأزياء": [
+                {ar: "أَرْتَدِي قَمِيصاً أَبْيَضَ وَبَنْطَلُوناً أَسْوَدَ", en: "I wear a white shirt and black pants"},
+                {ar: "هَذِهِ الفُسْتَانُ جَمِيلٌ جِدّاً", en: "This dress is very beautiful"},
+                {ar: "أَيْنَ اشْتَرَيْتِ هَذِهِ الحِذَاءَ؟", en: "Where did you buy these shoes?"},
+                {ar: "يَجِبُ غَسْلُ المَلَابِسِ قَبْلَ لَبْسِهَا", en: "Clothes should be washed before wearing them"},
+                {ar: "المَلَابِسُ التَّقْلِيدِيَّةُ جَمِيلَةٌ وَمُريحَةٌ", en: "Traditional clothes are beautiful and comfortable"},
+                {ar: "هَلْ هَذَا المِعْطَفُ دَافِئٌ؟", en: "Is this coat warm?"},
+                {ar: "أُحِبُّ ارْتِدَاءَ الأَلْوَانِ الفَاتِحَةِ فِي الصَّيْفِ", en: "I like to wear light colors in summer"}
+            ],
+            "الطعام والشراب": [
+                {ar: "أُحِبُّ أَكْلَ الأُرُزِّ مَعَ الدَّجَاجِ", en: "I like to eat rice with chicken"},
+                {ar: "هَلْ تَأْكُلُ الخُضَرَاوَاتِ الطَّازِجَةِ؟", en: "Do you eat fresh vegetables?"},
+                {ar: "العَصِيرُ الطَّازِجُ مُفِيدٌ لِلصِّحَّةِ", en: "Fresh juice is beneficial for health"},
+                {ar: "يَجِبُ تَنَاوُلُ ثَلَاثِ وَجَبَاتٍ يَوْمِيّاً", en: "Three meals should be eaten daily"},
+                {ar: "الفُطُورُ هُوَ أَهَمُّ وَجَبَةٍ فِي اليَوْمِ", en: "Breakfast is the most important meal of the day"},
+                {ar: "أَشْتَاقُ إِلَى طَعَامِ أُمِّي", en: "I miss my mother's food"},
+                {ar: "المَاءُ أَهَمُّ مَشْرُوبٍ لِلجَسَدِ", en: "Water is the most important drink for the body"}
+            ],
+            "الفواكه والخضروات": [
+                {ar: "التُّفَّاحُ أَحْمَرُ أَوْ أَخْضَرُ اللَّوْنِ", en: "Apple is red or green in color"},
+                {ar: "الْمَوْزُ غَنِيٌّ بالبُوتَاسِيُومِ", en: "Banana is rich in potassium"},
+                {ar: "الجَزَرُ مُفِيدٌ لِلْعَيْنَيْنِ", en: "Carrot is beneficial for the eyes"},
+                {ar: "البُرْتُقَالُ يَحْتَوِي عَلَى فِيتَامِينِ C", en: "Orange contains vitamin C"},
+                {ar: "الطَّمَاطِمُ تُسْتَخْدَمُ فِي الْكَثِيرِ مِنَ الأَطْبَاقِ", en: "Tomatoes are used in many dishes"},
+                {ar: "الْخِيَارُ يُسَاعِدُ فِي تَبْرِيدِ الْجَسَدِ", en: "Cucumber helps in cooling the body"},
+                {ar: "العِنَبُ مِنْ أَطْيَبِ الْفَوَاكِهِ", en: "Grapes are one of the tastiest fruits"}
+            ],
+            "المطبخ والطبخ": [
+                {ar: "أُحِبُّ طَبْخَ الأَكْلَاتِ التَّقْلِيدِيَّةِ", en: "I like cooking traditional dishes"},
+                {ar: "هَلْ تَعْرِفُ كَيْفَ تُعِدُّ الْكُسْكُسَ؟", en: "Do you know how to prepare couscous?"},
+                {ar: "يَجِبُ تَسْخِينُ الْفُرْنِ قَبْلَ طَبْخِ الْخُبْزِ", en: "The oven should be heated before baking bread"},
+                {ar: "الْمِلْحُ وَالْفِلْفِلُ مِنْ أَهَمِّ التَّوَابِلِ", en: "Salt and pepper are among the most important spices"},
+                {ar: "أُمِّي تُعِدُّ أَطْيَبَ الْحَلْوَيَاتِ", en: "My mother makes the tastiest sweets"},
+                {ar: "الْخُضَارُ الْمَشْوِيَّةُ صِحِّيَّةٌ وَلَذِيذَةٌ", en: "Grilled vegetables are healthy and delicious"},
+                {ar: "يَجِبُ غَسْلُ الْيَدَيْنِ قَبْلَ الْبَدْءِ فِي الطَّبْخِ", en: "Hands should be washed before starting to cook"}
+            ],
+            "المطاعم والمقاهي": [
+                {ar: "هَلْ يُمْكِنُنِي رُؤْيَةُ قَائِمَةِ الطَّعَامِ؟", en: "Can I see the menu?"},
+                {ar: "أُرِيدُ طَلَبَ سَلَطَةٍ وَشُورَبَةٍ", en: "I want to order a salad and soup"},
+                {ar: "هَلْ لَدَيْكُمْ أَطْبَاقٌ نَبَاتِيَّةٌ؟", en: "Do you have vegetarian dishes?"},
+                {ar: "الْقَهْوَةُ هُنَا لَذِيذَةٌ جِدّاً", en: "The coffee here is very delicious"},
+                {ar: "هَلْ يُمْكِنُنِي الْجُلُوسُ فِي الْخَارِجِ؟", en: "Can I sit outside?"},
+                {ar: "الْخِدْمَةُ فِي هَذَا الْمَطْعَمِ سَرِيعَةٌ وَجَيِّدَةٌ", en: "The service in this restaurant is fast and good"},
+                {ar: "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى الْفَاتُورَةِ؟", en: "Can I get the bill?"}
+            ],
+            "التسوق والأسواق": [
+                {ar: "أَيْنَ يُمْكِنُنِي شِرَاءُ مَلَابِسَ جَدِيدَةٍ؟", en: "Where can I buy new clothes?"},
+                {ar: "هَذَا الْقَمِيصُ جَمِيلٌ، كَمْ ثَمَنُهُ؟", en: "This shirt is beautiful, how much does it cost?"},
+                {ar: "هَلْ يُوجَدُ خَصْمٌ عَلَى هَذِهِ السِّلْعَةِ؟", en: "Is there a discount on this item?"},
+                {ar: "أُرِيدُ مَقَاساً أَكْبَرَ مِنْ هَذَا الْبَنْطَلُونِ", en: "I want a larger size of these pants"},
+                {ar: "هَلْ يُمْكِنُنِي تَجْرِبَةُ هَذِهِ الْأَحْذِيَةِ؟", en: "Can I try these shoes?"},
+                {ar: "السُّوقُ الشَّعْبِيُّ يَبِيعُ مُنْتَجَاتٍ تَقْلِيدِيَّةً", en: "The traditional market sells traditional products"},
+                {ar: "هَذَا السِّعْرُ مُرْتَفِعٌ جِدّاً، هَلْ يُوجَدُ سِعْرٌ أَفْضَلُ؟", en: "This price is too high, is there a better price?"}
+            ],
+            "المال والمشتريات": [
+                {ar: "كَمْ ثَمَنُ هَذِهِ السَّاعَةِ؟", en: "How much is this watch?"},
+                {ar: "هَلْ تَقْبَلُونَ الدَّفْعَ بِالبِطَاقَةِ؟", en: "Do you accept payment by card?"},
+                {ar: "أَيْنَ يُمْكِنُنِي صَرْفُ الْعُمْلَةِ؟", en: "Where can I exchange currency?"},
+                {ar: "لَدَيَّ مِئَةُ دِرْهَمٍ فَقَطْ", en: "I only have one hundred dirhams"},
+                {ar: "هَلْ يُوجَدُ صَرَّافٌ آلِيٌّ قَرِيبٌ مِنْ هُنَا؟", en: "Is there an ATM near here?"},
+                {ar: "أُرِيدُ شِرَاءَ هَدِيَّةٍ لِصَدِيقِي", en: "I want to buy a gift for my friend"},
+                {ar: "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى وَصْلٍ لِهَذِهِ الشِّرَاءَةِ؟", en: "Can I get a receipt for this purchase?"}
+            ],
+            "المنزل والأثاث": [
+                {ar: "الْبَيْتُ يَحْتَوِي عَلَى ثَلَاثِ غُرَفٍ وَمَطْبَخٍ", en: "The house contains three rooms and a kitchen"},
+                {ar: "الأَرْضِيَّةُ مُغَطَّاةٌ بِالسَّجَّادِ الْجَمِيلِ", en: "The floor is covered with beautiful carpet"},
+                {ar: "الْكُرْسِيُّ الْجَدِيدُ مُرِيحٌ جِدّاً", en: "The new chair is very comfortable"},
+                {ar: "الطَّاوِلَةُ مَصْنُوعَةٌ مِنَ الْخَشَبِ", en: "The table is made of wood"},
+                {ar: "السَّرِيرُ كَبِيرٌ وَمُرِيحٌ لِلنَّوْمِ", en: "The bed is large and comfortable for sleeping"},
+                {ar: "الْحَمَّامُ نَظِيفٌ وَجَمِيلٌ", en: "The bathroom is clean and beautiful"},
+                {ar: "الْمَطْبَخُ مُجَهَّزٌ بِأَحْدَثِ الأَجْهِزَةِ", en: "The kitchen is equipped with the latest appliances"}
+            ],
+            "الغرف والمساحات": [
+                {ar: "غُرْفَةُ النَّوْمِ هَادِئَةٌ وَمُرِيحَةٌ", en: "The bedroom is quiet and comfortable"},
+                {ar: "غُرْفَةُ الْمَعِيشَةِ وَاسِعَةٌ وَمُشْرِقَةٌ", en: "The living room is spacious and bright"},
+                {ar: "الْمَكْتَبُ مَكَانِي الْمُفَضَّلُ لِلْقِرَاءَةِ", en: "The office is my favorite place for reading"},
+                {ar: "الْحَدِيقَةُ الْخَلْفِيَّةُ جَمِيلَةٌ وَهَادِئَةٌ", en: "The backyard garden is beautiful and quiet"},
+                {ar: "غُرْفَةُ الْعَمَلِ مُنَظَّمَةٌ وَمُرَتَّبَةٌ", en: "The workroom is organized and tidy"},
+                {ar: "الْمَصْبَعُ يَضِيءُ الْغُرْفَةَ بِالنَّهَارِ", en: "The window illuminates the room during the day"},
+                {ar: "الْبَلَاطُ فِي الْحَمَّامِ جَدِيدٌ وَنَظِيفٌ", en: "The tiles in the bathroom are new and clean"}
+            ],
+            "الأعمال المنزلية": [
+                {ar: "يَجِبُ كَنْسُ الأَرْضِيَّةِ كُلَّ يَوْمٍ", en: "The floor should be swept every day"},
+                {ar: "غَسْلُ الْمَلَابِسِ مِنَ الْأَعْمَالِ الْمُهِمَّةِ", en: "Washing clothes is one of the important tasks"},
+                {ar: "تَنْظِيفُ الْحَمَّامِ يَسْتَغْرِقُ وَقْتاً طَوِيلاً", en: "Cleaning the bathroom takes a long time"},
+                {ar: "طَبْخُ الْعَشَاءِ مُسَاءَ كُلَّ يَوْمٍ", en: "Cooking dinner every evening"},
+                {ar: "تَرْتِيبُ الْغُرَفِ يَجْعَلُ الْبَيْتَ أَجْمَلَ", en: "Arranging the rooms makes the house more beautiful"},
+                {ar: "غَسْلُ الْأَوَانِي بَعْدَ كُلِّ وَجَبَةٍ", en: "Washing dishes after every meal"},
+                {ar: "رِيُّ النَّبَاتَاتِ فِي الْحَدِيقَةِ", en: "Watering the plants in the garden"}
+            ],
+            "المدينة والأماكن": [
+                {ar: "الْمَدِينَةُ كَبِيرَةٌ وَمُزْدَحِمَةٌ", en: "The city is large and crowded"},
+                {ar: "الْحَدَائِقُ الْعَامَّةُ جَمِيلَةٌ وَهَادِئَةٌ", en: "Public parks are beautiful and quiet"},
+                {ar: "الْمَتْحَفُ يَحْتَوِي عَلَى كَثِيرٍ مِنَ الْآثَارِ", en: "The museum contains many artifacts"},
+                {ar: "الْمَرْكَزُ التِّجَارِيُّ يَجْمَعُ كَثِيراً مِنَ الْمَحَلَّاتِ", en: "The commercial center gathers many shops"},
+                {ar: "الْمَكْتَبَةُ الْعَامَّةُ مَكَانٌ رَائِعٌ لِلتَّعَلُّمِ", en: "The public library is a great place for learning"},
+                {ar: "الْمُسْتَشْفَى يَقَعُ فِي وَسَطِ الْمَدِينَةِ", en: "The hospital is located in the center of the city"},
+                {ar: "الْمَدْرَسَةُ قَرِيبَةٌ مِنْ بَيْتِنَا", en: "The school is close to our house"}
+            ],
+            "الاتجاهات والمواقع": [
+                {ar: "كَيْفَ أَصِلُ إِلَى مَحَطَّةِ الْقِطَارِ؟", en: "How do I get to the train station?"},
+                {ar: "اتَّجِهْ يَسَاراً عِنْدَ الْإِشَارَةِ الضَّوْئِيَّةِ", en: "Turn left at the traffic light"},
+                {ar: "الْفُنْدُقُ وَرَاءَ الْمَرْكَزِ التِّجَارِيِّ", en: "The hotel is behind the commercial center"},
+                {ar: "اذْهَبْ مُسْتَقِيماً ثُمَّ اتَّجِهْ يَمِيناً", en: "Go straight then turn right"},
+                {ar: "الْمَطَارُ عَلَى بُعْدِ خَمْسَةِ كِيلُومِيتْرَاتٍ", en: "The airport is five kilometers away"},
+                {ar: "الْبَنْكُ بَيْنَ الْمَسْجِدِ وَالْمَدْرَسَةِ", en: "The bank is between the mosque and the school"},
+                {ar: "هَلْ يُمْكِنُكَ إِرْشَادِي إِلَى أَقْرَبِ مَحَطَّةِ بَاصٍ؟", en: "Can you guide me to the nearest bus station?"}
+            ],
+            "وسائل النقل": [
+                {ar: "أَسْتَخْدِمُ الْحَافِلَةَ لِلذَّهَابِ إِلَى الْعَمَلِ", en: "I use the bus to go to work"},
+                {ar: "الْقِطَارُ سَرِيعٌ وَمُرِيحٌ", en: "The train is fast and comfortable"},
+                {ar: "هَلْ تَسْتَخْدِمُ التَّاكْسِي كَثِيراً؟", en: "Do you use taxis often?"},
+                {ar: "الْمِتْرُو أَسْرَعُ وَسِيلَةِ نَقْلٍ فِي الْمَدِينَةِ", en: "The metro is the fastest means of transportation in the city"},
+                {ar: "سَأَسَافِرُ بِالطَّائِرَةِ إِلَى دُبَيَّ غَداً", en: "I will travel by plane to Dubai tomorrow"},
+                {ar: "الْبَاخِرَةُ تُسَافِرُ بَيْنَ الْجُزُرِ", en: "The ship travels between islands"},
+                {ar: "دَرَّاجَتِي هِيَ وَسِيلَتِي الْمُفَضَّلَةُ لِلتَّنَقُّلِ", en: "My bicycle is my favorite means of transportation"}
+            ],
+            "السفر والسياحة": [
+                {ar: "أَيْنَ تَنْتَوِي السَّفَرَ فِي الْعُطْلَةِ؟", en: "Where do you intend to travel during the holiday?"},
+                {ar: "سَأَزُورُ الْأَهْلَ فِي الْبَلَدِ الْأَصْلِيِّ", en: "I will visit relatives in the home country"},
+                {ar: "الْفِيزَا مَطْلُوبَةٌ لِلدُّخُولِ إِلَى بَعْضِ الْبُلْدَانِ", en: "A visa is required to enter some countries"},
+                {ar: "الْجَوَازُ سَفَرٍ مِنْ أَهَمِّ الْوَثَائِقِ لِلسَّفَرِ", en: "The passport is one of the most important documents for travel"},
+                {ar: "أُحِبُّ تَصْوِيرَ الْمَنَاظِرِ الطَّبِيعِيَّةِ أَثْنَاءَ السَّفَرِ", en: "I like photographing natural scenery during travel"},
+                {ar: "الْفُنْدُقُ مُريحٌ وَالْخِدْمَةُ جَيِّدَةٌ", en: "The hotel is comfortable and the service is good"},
+                {ar: "السَّفَرُ يُوسِّعُ الْأُفُقَ وَيُعَرِّفُنَا عَلَى ثَقَافَاتٍ جَدِيدَةٍ", en: "Travel broadens horizons and introduces us to new cultures"}
+            ],
+            "الفنادق والإقامة": [
+                {ar: "لَدَيَّ حَجْزٌ فِي الْفُنْدُقِ لِثَلَاثِ لَيَالٍ", en: "I have a hotel reservation for three nights"},
+                {ar: "هَلْ تَقْبَلُونَ الدَّفْعَ بِالْبِطَاقَةِ الْائْتِمَانِيَّةِ؟", en: "Do you accept payment by credit card?"},
+                {ar: "أَيْنَ غُرْفَةُ الْعَدَدِ وَالْقَهْوَةِ؟", en: "Where is the number and coffee room?"},
+                {ar: "هَلْ يُوجَدُ مَسْبَحٌ فِي الْفُنْدُقِ؟", en: "Is there a swimming pool in the hotel?"},
+                {ar: "أُرِيدُ غُرْفَةً بِشُرْفَةٍ تُطِلُّ عَلَى الْبَحْرِ", en: "I want a room with a balcony overlooking the sea"},
+                {ar: "وَقْتُ الْخُرُوجِ فِي الْعَاشِرَةِ صَبَاحاً", en: "Check-out time is at ten in the morning"},
+                {ar: "هَلْ يُوجَدُ خِدْمَةُ الْإِيقَاظِ؟", en: "Is there a wake-up service?"}
+            ],
+            "الهوايات والاهتمامات": [
+                {ar: "هَوَايَتِي الْمُفَضَّلَةُ هِيَ الْقِرَاءَةُ", en: "My favorite hobby is reading"},
+                {ar: "أَقْضِي وَقْتِي فِي تَعَلُّمِ اللُّغَاتِ", en: "I spend my time learning languages"},
+                {ar: "الرَّسْمُ يُسَاعِدُنِي عَلَى الْإِبْدَاعِ وَالتَّعْبِيرِ", en: "Drawing helps me with creativity and expression"},
+                {ar: "أُحِبُّ جَمْعَ الْطَّوَابِعِ وَالْعُمْلَاتِ", en: "I like collecting stamps and currencies"},
+                {ar: "الْتَصْوِيرُ الْفُوتُوغْرَافِيُّ هُوَ شَغَفِي", en: "Photography is my passion"},
+                {ar: "أَعْمَلُ فِي حَدِيقَتِي كُلَّ أُسْبُوعٍ", en: "I work in my garden every week"},
+                {ar: "الْخَيَاطَةُ وَالتَّطْرِيزُ مِنْ هَوَايَاتِي", en: "Sewing and embroidery are among my hobbies"}
+            ],
+            "الرياضة واللياقة": [
+                {ar: "أُمارِسُ الرِّيَاضَةَ ثَلَاثَ مَرَّاتٍ فِي الْأُسْبُوعِ", en: "I exercise three times a week"},
+                {ar: "كُرَةُ الْقَدَمِ هِيَ الرِّيَاضَةُ الْأَكْثَرُ شُعُوبَةً", en: "Football is the most popular sport"},
+                {ar: "السِّبَاحَةُ مُفِيدَةٌ لِجَمِيعِ عَضَلَاتِ الْجَسَدِ", en: "Swimming is beneficial for all body muscles"},
+                {ar: "أَذْهَبُ إِلَى النَّادِي الرِّيَاضِيِّ كُلَّ يَوْمٍ", en: "I go to the sports club every day"},
+                {ar: "الْجَرِي يُقَوِّي الْقَلْبَ وَالرِّئَتَيْنِ", en: "Running strengthens the heart and lungs"},
+                {ar: "يُوصَى بِمُمَارَسَةِ الرِّيَاضَةِ لِلمُحَافَظَةِ عَلَى الصِّحَّةِ", en: "Sports are recommended for maintaining health"},
+                {ar: "أُحِبُّ مُشَاهَدَةَ مُبَارَيَاتِ كُرَةِ السَّلَّةِ", en: "I like watching basketball matches"}
+            ],
+            "الموسيقى والفنون": [
+                {ar: "أُحِبُّ الْاسْتِمَاعَ إِلَى الْمُوسِيقَى الْهَادِئَةِ", en: "I like listening to quiet music"},
+                {ar: "الْعُودُ مِنْ أَهَمِّ الْآلَاتِ الْمُوسِيقِيَّةِ الْعَرَبِيَّةِ", en: "The oud is one of the most important Arabic musical instruments"},
+                {ar: "أَعْزِفُ عَلَى آلَةِ الْجِيتَارِ", en: "I play the guitar"},
+                {ar: "الرَّسْمُ يَعْكِسُ مَشَاعِرَ الْفَنَّانِ", en: "Drawing reflects the feelings of the artist"},
+                {ar: "أَزُورُ الْمَعَارِضَ الْفَنِّيَّةَ بِنِسْبَةٍ مُنْتَظَمَةٍ", en: "I visit art exhibitions regularly"},
+                {ar: "الْمُوسِيقَى تُحَسِّنُ الْمِزَاجَ وَتُرِيحُ الْأَعْصَابَ", en: "Music improves mood and relaxes nerves"},
+                {ar: "الْفَنُّ الْإِسْلَامِيُّ يَتَمَيَّزُ بِالزَّخَارِفِ الْجَمِيلَةِ", en: "Islamic art is distinguished by beautiful decorations"}
+            ],
+            "القراءة والكتب": [
+                {ar: "أَقْرَأُ كِتَاباً جَدِيداً كُلَّ شَهْرٍ", en: "I read a new book every month"},
+                {ar: "الرِّوَايَاتُ الْبُولِيسِيَّةُ هِيَ مُفَضَّلَتِي", en: "Detective novels are my favorite"},
+                {ar: "الْقُرْآنُ الْكَرِيمُ هُوَ أَهَمُّ كِتَابٍ فِي حَيَاتِي", en: "The Holy Quran is the most important book in my life"},
+                {ar: "أَحْفَظُ بَعْضَ الْأَشْعَارِ الْعَرَبِيَّةِ الْقَدِيمَةِ", en: "I memorize some ancient Arabic poems"},
+                {ar: "الْمَكْتَبَةُ تَضُمُّ آلافَ الْكُتُبِ فِي مُخْتَلَفِ الْمَجَالَاتِ", en: "The library contains thousands of books in various fields"},
+                {ar: "الْقِرَاءَةُ تُوَسِّعُ الْمَعْرِفَةَ وَتُطَوِّرُ اللُّغَةَ", en: "Reading expands knowledge and develops language"},
+                {ar: "أُحِبُّ قِرَاءَةَ كُتُبِ التَّارِيخِ وَالسِّيَرِ", en: "I like reading history and biography books"}
+            ],
+            "الحيوانات والطبيعة": [
+                {ar: "الْقِطَطُ مِنْ أَلْطَفِ الْحَيَوَانَاتِ الْأَلِيفَةِ", en: "Cats are among the gentlest pets"},
+                {ar: "الْأَسُودُ مَلِكُ الْغَابَةِ", en: "Lions are the kings of the jungle"},
+                {ar: "الطُّيُورُ تُغَرِّدُ فِي الصَّبَاحِ", en: "Birds chirp in the morning"},
+                {ar: "الْبَحْرُ يَحْتَوِي عَلَى أَنْوَاعٍ كَثِيرَةٍ مِنَ الْأَسْمَاكِ", en: "The sea contains many types of fish"},
+                {ar: "الْجِبَالُ تُعْطِي مَنْظَراً رَائِعاً لِلطَّبِيعَةِ", en: "Mountains give a wonderful view of nature"},
+                {ar: "الزُّهُورُ تُضْفِي جَمَالاً عَلَى الْحَدَائِقِ", en: "Flowers add beauty to gardens"},
+                {ar: "يَجِبُ حِمَايَةُ الْحَيَوَانَاتِ الْمُهَدَّدَةِ بِالِانْقِرَاضِ", en: "Endangered animals must be protected"}
+            ],
+            "التكنولوجيا والإنترنت": [
+                {ar: "أَسْتَخْدِمُ الْحَاسُوبَ فِي عَمَلِي وَدِرَاسَتِي", en: "I use the computer in my work and studies"},
+                {ar: "الْإِنْتَرْنِتْ غَيَّرَ طَرِيقَةَ تَوَاصُلِنَا", en: "The internet has changed our way of communication"},
+                {ar: "التِّكْنُولُوجِيَا سَاعَدَتْ فِي تَطَوُّرِ الْعِلْمِ", en: "Technology has helped in the development of science"},
+                {ar: "أَتَعَلَّمُ بَرْمَجَةَ الْحَوَاسِيبِ", en: "I learn computer programming"},
+                {ar: "الشَّبَكَاتُ الْاِجْتِمَاعِيَّةُ مِنْ أَهَمِّ تَطْبِيقَاتِ الْإِنْتَرْنِتِ", en: "Social networks are among the most important internet applications"},
+                {ar: "الْهَاتِفُ الذَّكِيُّ أَصْبَحَ جُزْءاً أَسَاسِيّاً مِنْ حَيَاتِنَا", en: "The smartphone has become an essential part of our lives"},
+                {ar: "يَجِبُ حِمَايَةُ الْبَيَانَاتِ الشَّخْصِيَّةِ عَلَى الْإِنْتَرْنِتِ", en: "Personal data must be protected on the internet"}
+            ],
+            "الهواتف والاتصالات": [
+                {ar: "هَاتِفِي الْجَوَّالُ يَسْمَحُ لِي بِالْإِتِّصَالِ بِأَيّ وَقْتٍ", en: "My mobile phone allows me to contact at any time"},
+                {ar: "أُرْسِلُ الرَّسَائِلَ النَّصِّيَّةَ كَثِيراً", en: "I send text messages often"},
+                {ar: "الْإِتِّصَالُ الْبِيدِيُّ أَسْرَعُ مِنَ الرَّسَائِلِ", en: "Voice call is faster than messages"},
+                {ar: "هَلْ يُمْكِنُنِي الْإِتِّصَالُ بِكَ غَداً؟", en: "Can I call you tomorrow?"},
+                {ar: "شَبَكَةُ الْإِنْتَرْنِتِ ضَعِيفَةٌ فِي هَذَا الْمَكَانِ", en: "The internet network is weak in this place"},
+                {ar: "أَحْتَاجُ شَحْنَ هَاتِفِي قَبْلَ الْخُرُوجِ", en: "I need to charge my phone before going out"},
+                {ar: "الْإِتِّصَالَاتُ الْبِيدِيَّةُ أَكْثَرُ شَخْصِيَّةً مِنَ الرَّسَائِلِ", en: "Voice calls are more personal than messages"}
+            ],
+            "الوظائف والمهن": [
+                {ar: "أَعْمَلُ مُهَنْدِساً فِي شَرِكَةِ بِنَاءٍ", en: "I work as an engineer in a construction company"},
+                {ar: "الطَّبِيبُ يُعَالِجُ الْمَرْضَى وَيَحَافِظُ عَلَى صِحَّتِهِمْ", en: "The doctor treats patients and maintains their health"},
+                {ar: "الْمُعَلِّمُ يُعَلِّمُ الْأَطْفَالَ وَيُرَبِّيهِمْ", en: "The teacher teaches and raises children"},
+                {ar: "أُمِّي طَبَّاخَةٌ مَاهِرَةٌ", en: "My mother is a skilled cook"},
+                {ar: "أُحِبُّ عَمَلِي كَمُوَظَّفٍ فِي الْبَنْكِ", en: "I like my job as a bank employee"},
+                {ar: "الْحِرَفِيُّونَ يَصْنَعُونَ أَشْيَاءَ رَائِعَةً بِيَدَيْهِمْ", en: "Craftsmen make wonderful things with their hands"},
+                {ar: "الزِّرَاعَةُ مِنْ أَقْدَمِ الْمِهَنِ فِي التَّارِيخِ", en: "Agriculture is one of the oldest professions in history"}
+            ],
+            "العمل والمكتب": [
+                {ar: "أَذْهَبُ إِلَى الْعَمَلِ كُلَّ يَوْمٍ عِنْدَ السَّاعَةِ الثَّامِنَةِ", en: "I go to work every day at eight o'clock"},
+                {ar: "الزُّمَلَاءُ فِي الْعَمَلِ لَطِيفُونَ وَمُتَعَاوِنُونَ", en: "Colleagues at work are kind and cooperative"},
+                {ar: "الْإِجْتَمَاعَاتُ تَسْتَغْرِقُ وَقْتاً طَوِيلاً", en: "Meetings take a long time"},
+                {ar: "أَعْمَلُ عَلَى الْحَاسُوبِ طَوَالَ الْيَوْمِ", en: "I work on the computer all day"},
+                {ar: "الرَّاتِبُ يُدْفَعُ فِي نِهَايَةِ كُلِّ شَهْرٍ", en: "The salary is paid at the end of each month"},
+                {ar: "الْعَمَلُ مِنْ الْبَيْتِ أَصْبَحَ شَائِعاً بَعْدَ الْجَائِحَةِ", en: "Working from home has become common after the pandemic"},
+                {ar: "يَجِبُ الْإِنْتِهَاءُ مِنَ الْعَمَلِ قَبْلَ مَوْعِدِهِ", en: "Work must be completed before its deadline"}
+            ],
+            "الأعمال والتجارة": [
+                {ar: "أَدِيرُ شَرِكَةَ تِجَارَةٍ صَغِيرَةً", en: "I manage a small trading company"},
+                {ar: "التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ مُزْدَهِرَةٌ هَذِهِ الْأَيَّامِ", en: "E-commerce is thriving these days"},
+                {ar: "الرِّبْحُ هُوَ الْهَدَفُ الرَّئِيسِيُّ لِلتِّجَارَةِ", en: "Profit is the main goal of trade"},
+                {ar: "الْمُنَافَسَةُ فِي أَسْوَاقِ الْأَعْمَالِ شَدِيدَةٌ", en: "Competition in business markets is intense"},
+                {ar: "الْعَمَلَاءُ هُمْ عِمَادُ أَيّ نَشَاطٍ تِجَارِيٍّ", en: "Customers are the backbone of any commercial activity"},
+                {ar: "الْبَيْعُ وَالشِّرَاءُ يَحْتَاجَانِ إِلَى خِبْرَةٍ وَدِرَايَةٍ", en: "Buying and selling require experience and knowledge"},
+                {ar: "الْإِنْتَرْنِتْ فَتَحَ آفَاقاً جَدِيدَةً لِلْأَعْمَالِ", en: "The internet has opened new horizons for business"}
+            ],
+            "الصحة والطب": [
+                {ar: "يَجِبُ مُرَاجَعَةُ الطَّبِيبِ دَوْرِيّاً", en: "The doctor should be visited regularly"},
+                {ar: "الْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاجِ", en: "Prevention is better than cure"},
+                {ar: "الْأَدْوِيَةُ تُسَاعِدُ فِي عِلَاجِ الْأَمْرَاضِ", en: "Medicines help in treating diseases"},
+                {ar: "الْغِذَاءُ الصِّحِّيُّ يُقَوِّي الْمَنَاعَةَ", en: "Healthy food strengthens immunity"},
+                {ar: "الْتَّحَالِيلُ الطِّبِّيَّةُ تُظْهِرُ حَالَةَ الْجَسَدِ", en: "Medical tests show the condition of the body"},
+                {ar: "الْعَقَاقِيرُ يَجِبُ أَنْ تُؤْخَذَ بِاسْتِشَارَةِ طَبِيبٍ", en: "Medications should be taken with a doctor's consultation"},
+                {ar: "الرَّاحَةُ النَّفْسِيَّةُ تُسَاعِدُ فِي الشِّفَاءِ", en: "Psychological comfort helps in healing"}
+            ],
+            "المستشفى والعيادة": [
+                {ar: "الْمُسْتَشْفَى يَحْتَوِي عَلَى أَقْسَامٍ مُخْتَلِفَةٍ", en: "The hospital contains different departments"},
+                {ar: "الْمُمْرِضَاتُ يُقَدِّمْنَ رِعَايَةً طِيبِّيَّةً لِلْمَرْضَى", en: "Nurses provide good care for patients"},
+                {ar: "الْعِيَادَةُ نَظِيفَةٌ وَمُجَهَّزَةٌ بِأَحْدَثِ الْأَجْهِزَةِ", en: "The clinic is clean and equipped with the latest devices"},
+                {ar: "يَجِبُ الْانْتِظَارُ فِي طَابُورِ الْمَرْضَى", en: "You must wait in the patient queue"},
+                {ar: "الطَّبِيبُ يُجْرِي الْفَحْصَاتِ اللَّازِمَةَ", en: "The doctor performs the necessary examinations"},
+                {ar: "الْعَمَلِيَّاتُ الْجِرَاحِيَّةُ تَحْتَاجُ إِلَى دِقَّةٍ عَالِيَةٍ", en: "Surgical operations require high precision"},
+                {ar: "الْمُسْتَشْفَى يُقَدِّمُ خِدْمَاتٍ طِبِّيَّةٍ مُتَكَامِلَةٍ", en: "The hospital provides comprehensive medical services"}
+            ],
+            "الطوارئ والإسعافات": [
+                {ar: "اتَّصِلْ بِرَقْمِ الطَّوَارِئِ فِي حَالَةِ الْخَطَرِ", en: "Call the emergency number in case of danger"},
+                {ar: "سَيَّارَةُ الْإِسْعَافِ تَصِلُ بِسُرْعَةٍ", en: "The ambulance arrives quickly"},
+                {ar: "يَجِبُ مَعْرِفَةُ أَسَاسِيَّاتِ الْإِسْعَافَاتِ الْأُولَى", en: "First aid basics must be known"},
+                {ar: "الْإِنْقَاذُ يُنْقِذُ حَيَاةَ الْأَشْخَاصِ فِي الْخَطَرِ", en: "Rescue saves the lives of people in danger"},
+                {ar: "الْحُرُوقُ تَحْتَاجُ إِلَى عِلَاجٍ فَوْرِيٍّ", en: "Burns require immediate treatment"},
+                {ar: "الْكَسْرُ يَحْتَاجُ إِلَى جَبْسٍ", en: "Fracture needs casting"},
+                {ar: "يَجِبُ الْحِفَاظُ عَلَى هَدُوءٍ فِي حَالَاتِ الطَّوَارِئِ", en: "Calm must be maintained in emergency situations"}
+            ],
+            "البيئة والطبيعة": [
+                {ar: "الْبِيئَةُ النَّظِيفَةُ حَقٌّ لِكُلِّ إِنْسَانٍ", en: "Clean environment is a right for every human"},
+                {ar: "يَجِبُ الْحِفَاظُ عَلَى الْمِيَاهِ مِنَ التَّلَوُّثِ", en: "Water must be kept from pollution"},
+                {ar: "الْأَشْجَارُ تُنَقِّي الْهَوَاءَ وَتُعْطِي الظِّلَّ", en: "Trees purify the air and provide shade"},
+                {ar: "التَّلَوُّثُ الْبِيئِيُّ يُؤَثِّرُ عَلَى صِحَّةِ الْإِنْسَانِ", en: "Environmental pollution affects human health"},
+                {ar: "الطَّبِيعَةُ تَمْنَحُنَا الْجَمَالَ وَالرَّاحَةَ", en: "Nature gives us beauty and comfort"},
+                {ar: "الْحِفَاظُ عَلَى الْبِيئَةِ وَاجِبٌ عَلَى جَمِيعِ النَّاسِ", en: "Preserving the environment is a duty for all people"},
+                {ar: "الْمُخَلَّفَاتُ تَسْبَبُ تَلَوُّثاً كَبِيراً لِلْبِيئَةِ", en: "Waste causes great pollution to the environment"}
+            ],
+            "العطلات والمناسبات": [
+                {ar: "أُحِبُّ الْإِجَازَاتِ لِأَنَّهَا فُرْصَةٌ لِلرَّاحَةِ", en: "I like holidays because they are an opportunity to rest"},
+                {ar: "الْعِيدُ فُرْصَةٌ لِلِالْتِقَاءِ بِالْأَهْلِ وَالْأَصْدِقَاءِ", en: "Eid is an opportunity to meet family and friends"},
+                {ar: "أُهَنِّئُكَ بِمُنَاسَبَةِ عِيدِ مِيلَادِكَ", en: "I congratulate you on your birthday"},
+                {ar: "الْحَفْلَاتُ تَجْمَعُ الْأَحِبَّةَ وَالْأَقَارِبَ", en: "Parties bring together loved ones and relatives"},
+                {ar: "الْإِجَازَاتُ الرَّسْمِيَّةُ عَدَدُهَا قَلِيلٌ فِي السَّنَةِ", en: "Official holidays are few in number per year"},
+                {ar: "الْأَعْيَادُ الدِّينِيَّةُ مِنْ أَهَمِّ الْمُنَاسَبَاتِ", en: "Religious holidays are among the most important occasions"},
+                {ar: "الْإِجَازَاتُ تُسَاعِدُنَا عَلَى شَحْذِ الْهَمَمِ وَالرَّاحَةِ", en: "Holidays help us recharge and rest"}
+            ],
+            "الدين والروحانيات": [
+                {ar: "الصَّلَاةُ عِمَادُ الدِّينِ", en: "Prayer is the pillar of religion"},
+                {ar: "الصَّوْمُ يُقَوِّي الْإِرَادَةَ وَيُطَهِّرُ النَّفْسَ", en: "Fasting strengthens will and purifies the soul"},
+                {ar: "الذِّكْرُ يُرِيحُ الْقَلْبَ وَيُطْمَئِنُ النَّفْسَ", en: "Remembrance of God comforts the heart and reassures the soul"},
+                {ar: "الْقُرْآنُ هُدىً لِلنَّاسِ", en: "The Quran is guidance for people"},
+                {ar: "الدُّعَاءُ سَبَبٌ لِاسْتِجَابَةِ الْحَوَائِجِ", en: "Supplication is a reason for answering needs"},
+                {ar: "الرُّوحَانِيَّاتُ تُعْطِي مَعْنَى لِلْحَيَاةِ", en: "Spirituality gives meaning to life"},
+                {ar: "الْإِيمَانُ يُعْطِي قُوَّةً وَأَمْلاً فِي الْحَيَاةِ", en: "Faith gives strength and hope in life"}
+            ],
+            "الثقافة والتقاليد": [
+                {ar: "كُلُّ شَعْبٍ لَهُ ثَقَافَتُهُ وَتَقَالِيدُهُ", en: "Every people has its culture and traditions"},
+                {ar: "الْعَرَبُ يَشْتَهُرُونَ بِالْكَرَمِ وَالضِّيَافَةِ", en: "Arabs are famous for generosity and hospitality"},
+                {ar: "اللُّغَةُ الْعَرَبِيَّةُ مِنْ أَقْدَمِ اللُّغَاتِ", en: "The Arabic language is one of the oldest languages"},
+                {ar: "الْمَلَابِسُ التَّقْلِيدِيَّةُ تُعَبِّرُ عَنِ الْهَوِيَّةِ", en: "Traditional clothes express identity"},
+                {ar: "الْأَطْعِمَةُ التَّقْلِيدِيَّةُ جُزْءٌ مِنَ الثَّقَافَةِ", en: "Traditional foods are part of culture"},
+                {ar: "الْعُرْسُ التَّقْلِيدِيُّ يَحْتَفِي بِالْعَادَاتِ الْقَدِيمَةِ", en: "The traditional wedding celebrates old customs"},
+                {ar: "الْفُنُونُ الشَّعْبِيَّةُ تَعْكِسُ ثَقَافَةَ الْمُجْتَمَعِ", en: "Folk arts reflect the culture of society"}
+            ],
+            "الأخلاق والقيم": [
+                {ar: "الصِّدْقُ مِنْ أَجْمَلِ الصِّفَاتِ", en: "Honesty is one of the most beautiful qualities"},
+                {ar: "الْأَمَانَةُ مِنْ أَسَاسِيَّاتِ الْحَيَاةِ", en: "Trustworthiness is one of the basics of life"},
+                {ar: "الْإِخْلَاصُ فِي الْعَمَلِ يُؤَدِّي إِلَى النَّجَاحِ", en: "Sincerity in work leads to success"},
+                {ar: "الْوَفَاءُ بِالْعُهُودِ مِنْ صِفَاتِ الْمُؤْمِنِينَ", en: "Fulfilling covenants is one of the characteristics of believers"},
+                {ar: "الْعَفْوُ عِنْدَ الْمَقْدِرَةِ مِنْ أَجْمَلِ الْأَخْلَاقِ", en: "Forgiveness when able is one of the most beautiful morals"},
+                {ar: "التَّوَاضُعُ يُكَسِّبُ الْمَحَبَّةَ وَالْإِكْرَامَ", en: "Humility earns love and respect"},
+                {ar: "الْإِحْسَانُ إِلَى النَّاسِ سَبَبٌ لِبَرَكَةِ الْحَيَاةِ", en: "Kindness to people is a reason for the blessing of life"}
+            ],
+            "الآداب والتعاملات": [
+                {ar: "الِاسْتِئْذَانُ قَبْلَ الدُّخُولِ مِنْ آدَابِ الْإِسْلَامِ", en: "Seeking permission before entering is one of the etiquettes of Islam"},
+                {ar: "الْبَسْمَلَةُ قَبْلَ الْأَكْلِ مِنَ الْآدَابِ", en: "Saying 'Bismillah' before eating is one of the etiquettes"},
+                {ar: "الِاحْتِرَامُ لِلْكَبِيرِ مِنْ أَجْمَلِ الْعَادَاتِ", en: "Respect for elders is one of the most beautiful habits"},
+                {ar: "الرِّفقُ بِالْحَيَوَانَاتِ مِنْ آدَابِ الْإِسْلَامِ", en: "Gentleness with animals is one of the etiquettes of Islam"},
+                {ar: "طَلَاقَةُ الْوَجْهِ سَبَبٌ لِكَسْبِ الْقُلُوبِ", en: "A cheerful face is a reason to win hearts"},
+                {ar: "حُسْنُ الْخُلُقِ يَجْلِبُ الْمَحَبَّةَ بَيْنَ النَّاسِ", en: "Good character brings love between people"},
+                {ar: "الْحِفَاظُ عَلَى النَّظَافَةِ مِنَ الْآدَابِ الْمُهِمَّةِ", en: "Maintaining cleanliness is one of the important etiquettes"}
+            ],
+            "التعبيرات الشائعة": [
+                {ar: "فِي السَّمَاءِ سَعَةٌ", en: "There is plenty of room in the sky (meaning: there's always a solution)"},
+                {ar: "كُلُّ يَوْمٍ هُوَ فِي شَأْنٍ", en: "Every day He is in a state (meaning: God's power is continuous)"},
+                {ar: "الْعَيْنُ بَصِيرَةٌ وَالْيَدُ قَصِيرَةٌ", en: "The eye is seeing but the hand is short (meaning: desire exceeds ability)"},
+                {ar: "مَنْ جَدَّ وَجَدَ", en: "Whoever strives will find (meaning: effort leads to success)"},
+                {ar: "الْوَقْتُ كَالسَّيْفِ إِنْ لَمْ تَقْطَعْهُ قَطَعَكَ", en: "Time is like a sword, if you don't cut it, it cuts you"},
+                {ar: "الْقُرْبُ مِنَ الْبَيْتِ أَمَانٌ", en: "Closeness to home is safety (meaning: staying close to home is safer)"},
+                {ar: "الْحَرْبُ سَفَهَاءُ", en: "War is foolishness (meaning: war brings destruction and loss)"}
+            ]
+        };
+
+        // العناصر الأساسية
+        const topicsGrid = document.getElementById('topicsGrid');
+        const contentSection = document.getElementById('contentSection');
+        const backButton = document.getElementById('backButton');
+        const searchInput = document.getElementById('searchInput');
+        const sectionTitle = document.getElementById('sectionTitle');
+        const sectionTitleEn = document.getElementById('sectionTitleEn');
+        const sentencesContainer = document.getElementById('sentencesContainer');
+        const languageToggle = document.getElementById('languageToggle');
+        const scrollToTopics = document.getElementById('scrollToTopics');
+        const scrollToTop = document.getElementById('scrollToTop');
+
+        // حالة اللغة الافتراضية
+        let isArabic = true;
+
+        // دالة لعرض جميع الموضوعات في الشبكة
+        function renderTopics(filteredTopics = topics) {
+            topicsGrid.innerHTML = '';
+            filteredTopics.forEach(topic => {
+                const topicCard = document.createElement('div');
+                topicCard.className = 'topic-card bilingual';
+                topicCard.dataset.topic = topic.name;
+                topicCard.innerHTML = 
+                    `<i class="${topic.icon} topic-icon"></i>
+                    <div class="topic-name">${topic.name}</div>
+                    <div class="topic-name-en">${topic.nameEn}</div>`;
+                topicCard.addEventListener('click', () => showTopicContent(topic));
+                topicsGrid.appendChild(topicCard);
+            });
+            updateLanguageDisplay();
+        }
+
+        // دالة لعرض محتوى الموضوع (الجمل)
+        function showTopicContent(topic) {
+            sectionTitle.textContent = topic.name;
+            sectionTitleEn.textContent = topic.nameEn;
+            sentencesContainer.innerHTML = '';
+
+            // إذا كان الموضوع هو حروف اللغة العربية، عرض الحروف
+            if (topic.name === "حروف اللغة العربية") {
+                const alphabetContainer = document.createElement('div');
+                alphabetContainer.className = 'alphabet-grid';
+                
+                arabicAlphabet.forEach(letter => {
+                    const letterCard = document.createElement('div');
+                    letterCard.className = 'letter-card';
+                    letterCard.innerHTML = 
+                        `<div class="arabic-letter">${letter.letter}</div>
+                         <div class="letter-name">${letter.name}</div>
+                         <div class="letter-name en-text hide-en">${letter.pronunciation}</div>`;
+                    
+                    // إضافة زر الاستماع للحرف
+                    const audioButton = document.createElement('button');
+                    audioButton.className = 'audio-button';
+                    audioButton.innerHTML = `<i class="fas fa-volume-up"></i>`;
+                    audioButton.style.marginTop = '0.5rem';
+                    audioButton.style.padding = '0.5rem';
+                    audioButton.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        speakText(letter.letter, audioButton, null, null);
+                    });
+                    
+                    letterCard.appendChild(audioButton);
+                    alphabetContainer.appendChild(letterCard);
+                });
+                
+                sentencesContainer.appendChild(alphabetContainer);
+            } else {
+                // عرض الجمل العادية للمواضيع الأخرى
+                const topicSentences = sentences[topic.name] || [];
+
+                topicSentences.forEach((s, index) => {
+                    const sentenceCard = document.createElement('div');
+                    sentenceCard.className = 'sentence-card';
+                    
+                    sentenceCard.innerHTML = 
+                        `<div class="arabic-sentence ar-text">${s.ar}</div>
+                        <div class="english-translation">${s.en}</div>
+                        <div class="audio-controls">
+                            <button class="audio-button play-btn" data-sentence="${s.ar}">
+                                <i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>
+                            </button>
+                            <button class="audio-button repeat-button" data-sentence="${s.ar}">
+                                <i class="fas fa-redo"></i> <span class="ar-text">كرر</span><span class="en-text hide-en">Repeat</span>
+                            </button>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+                        <div class="tts-status"></div>`;
+                    sentencesContainer.appendChild(sentenceCard);
+                });
+            }
+
+            topicsGrid.style.display = 'none';
+            contentSection.style.display = 'block';
+            searchInput.style.display = 'none';
+            updateLanguageDisplay();
+            
+            // إضافة مستمعي الأحداث للأزرار الجديدة
+            addAudioButtonListeners();
+            
+            // التمرير إلى الأعلى لعرض المحتوى
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // دالة للعودة إلى شبكة الموضوعات
+        backButton.addEventListener('click', () => {
+            contentSection.style.display = 'none';
+            topicsGrid.style.display = 'grid';
+            searchInput.style.display = 'flex';
+            window.speechSynthesis.cancel(); // إيقاف أي صوت قيد التشغيل
+            
+            // التمرير إلى الأعلى لعرض المواضيع
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // دالة البحث
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase().trim();
+            let filteredTopics = topics.filter(topic => 
+                topic.name.includes(searchTerm) || topic.nameEn.toLowerCase().includes(searchTerm)
+            );
+
+            // البحث داخل الجمل
+            const topicsWithMatchingSentences = new Set();
+            for (const topicName in sentences) {
+                const matchingSentence = sentences[topicName].some(s => 
+                    s.ar.includes(searchTerm) || s.en.toLowerCase().includes(searchTerm)
+                );
+                if (matchingSentence) {
+                    topicsWithMatchingSentences.add(topicName);
+                }
+            }
+
+            // دمج نتائج البحث
+            topicsWithMatchingSentences.forEach(topicName => {
+                const topic = topics.find(t => t.name === topicName);
+                if (topic && !filteredTopics.includes(topic)) {
+                    filteredTopics.push(topic);
+                }
+            });
+
+            renderTopics(filteredTopics);
+        });
+
+        // وظيفة تحويل النص إلى كلام
+        function speakText(text, button, progressBar, statusElement) {
+            // التحقق من دعم Web Speech API
+            if (!window.speechSynthesis) {
+                if (statusElement) {
+                    statusElement.textContent = "المتصفح لا يدعم خاصية تحويل النص إلى كلام";
+                    statusElement.className = "tts-status error";
+                }
+                if (button) button.classList.remove('loading');
+                return;
+            }
+
+            // إنشاء كائن النطق
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // تعيين اللغة إلى العربية
+            utterance.lang = 'ar-SA';
+            utterance.rate = 0.8; // سرعة النطق
+            utterance.pitch = 1; // نبرة الصوت
+            utterance.volume = 1; // مستوى الصوت
+
+            // تحديث واجهة المستخدم عند بدء النطق
+            utterance.onstart = function() {
+                if (button) {
+                    button.classList.add('playing');
+                    button.innerHTML = `<i class="fas fa-pause"></i> <span class="ar-text">إيقاف</span><span class="en-text hide-en">Pause</span>`;
+                }
+                if (progressBar) progressBar.style.display = 'block';
+                if (statusElement) {
+                    statusElement.textContent = "جاري التشغيل...";
+                    statusElement.className = "tts-status active";
+                }
+            };
+
+            // تحديث واجهة المستخدم عند انتهاء النطق
+            utterance.onend = function() {
+                if (button) {
+                    button.classList.remove('playing', 'loading');
+                    button.innerHTML = `<i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>`;
+                }
+                if (progressBar) progressBar.style.display = 'none';
+                if (statusElement) {
+                    statusElement.textContent = "اكتمل التشغيل";
+                    setTimeout(() => {
+                        statusElement.textContent = "";
+                        statusElement.className = "tts-status";
+                    }, 2000);
+                }
+            };
+
+            // تحديث واجهة المستخدم عند حدوث خطأ
+            utterance.onerror = function(event) {
+                if (button) {
+                    button.classList.remove('playing', 'loading');
+                    button.innerHTML = `<i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>`;
+                }
+                if (progressBar) progressBar.style.display = 'none';
+                if (statusElement) {
+                    statusElement.textContent = "حدث خطأ أثناء التشغيل";
+                    statusElement.className = "tts-status error";
+                }
+            };
+
+            // بدء النطق
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // دالة لإضافة مستمعي الأحداث لأزرار الصوت
+        function addAudioButtonListeners() {
+            const playButtons = document.querySelectorAll('.play-btn');
+            const repeatButtons = document.querySelectorAll('.repeat-button');
+            
+            playButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const sentence = this.dataset.sentence;
+                    const progressBar = this.closest('.sentence-card').querySelector('.progress-bar');
+                    const progress = progressBar.querySelector('.progress');
+                    const statusElement = this.closest('.sentence-card').querySelector('.tts-status');
+                    
+                    // إذا كان الصوت قيد التشغيل، توقفه
+                    if (this.classList.contains('playing')) {
+                        window.speechSynthesis.cancel();
+                        this.classList.remove('playing');
+                        this.innerHTML = `<i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>`;
+                        progressBar.style.display = 'none';
+                        statusElement.textContent = "تم الإيقاف";
+                        statusElement.className = "tts-status";
+                        setTimeout(() => {
+                            statusElement.textContent = "";
+                        }, 2000);
+                    } else {
+                        // إيقاف أي صوت آخر قيد التشغيل
+                        document.querySelectorAll('.audio-button.playing').forEach(btn => {
+                            btn.classList.remove('playing');
+                            btn.innerHTML = `<i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>`;
+                            const card = btn.closest('.sentence-card');
+                            if (card) {
+                                card.querySelector('.progress-bar').style.display = 'none';
+                                card.querySelector('.tts-status').textContent = "";
+                            }
+                        });
+                        
+                        // تشغيل الصوت الجديد
+                        this.classList.add('loading');
+                        this.innerHTML = `<i class="fas fa-spinner"></i> <span class="ar-text">جاري التحميل</span><span class="en-text hide-en">Loading</span>`;
+                        
+                        // محاكاة تحميل الصوت
+                        setTimeout(() => {
+                            speakText(sentence, this, progressBar, statusElement);
+                        }, 500);
+                    }
+                });
+            });
+            
+            repeatButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const sentence = this.dataset.sentence;
+                    const progressBar = this.closest('.sentence-card').querySelector('.progress-bar');
+                    const progress = progressBar.querySelector('.progress');
+                    const statusElement = this.closest('.sentence-card').querySelector('.tts-status');
+                    
+                    // إيقاف أي صوت آخر قيد التشغيل
+                    document.querySelectorAll('.audio-button.playing').forEach(btn => {
+                        btn.classList.remove('playing');
+                        btn.innerHTML = `<i class="fas fa-volume-up"></i> <span class="ar-text">استمع</span><span class="en-text hide-en">Listen</span>`;
+                        const card = btn.closest('.sentence-card');
+                        if (card) {
+                            card.querySelector('.progress-bar').style.display = 'none';
+                            card.querySelector('.tts-status').textContent = "";
+                        }
+                    });
+                    
+                    // تشغيل الصوت الجديد
+                    this.classList.add('loading');
+                    this.innerHTML = `<i class="fas fa-spinner"></i> <span class="ar-text">جاري التحميل</span><span class="en-text hide-en">Loading</span>`;
+                    
+                    // محاكاة تحميل الصوت
+                    setTimeout(() => {
+                        speakText(sentence, this, progressBar, statusElement);
+                    }, 500);
+                });
+            });
+        }
+
+        // وظيفة تبديل اللغة
+        function updateLanguageDisplay() {
+            const arElements = document.querySelectorAll('.ar-text');
+            const enElements = document.querySelectorAll('.en-text');
+            const toggleText = isArabic ? 'English' : 'العربية';
+            const toggleIcon = isArabic ? 'fas fa-language' : 'fas fa-language';
+
+            arElements.forEach(el => el.classList.toggle('hide-ar', !isArabic));
+            enElements.forEach(el => el.classList.toggle('hide-en', isArabic));
+
+            languageToggle.innerHTML = `<i class="${toggleIcon}"></i> ${toggleText}`;
+            document.documentElement.setAttribute('dir', isArabic ? 'rtl' : 'ltr');
+            document.querySelector('.back-button i').className = isArabic ? 'fas fa-arrow-right' : 'fas fa-arrow-left';
+        }
+
+        languageToggle.addEventListener('click', () => {
+            isArabic = !isArabic;
+            updateLanguageDisplay();
+        });
+
+        // التحكم في أزرار التمرير
+        scrollToTopics.addEventListener('click', () => {
+            topicsGrid.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        scrollToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // إظهار/إخفاء أزرار التمرير بناءً على موضع التمرير
+        window.addEventListener('scroll', () => {
+            // زر الانتقال للموضوعات - يظهر فقط في الجوال وعند عدم رؤية الموضوعات
+            if (window.innerWidth <= 768) {
+                const topicsRect = topicsGrid.getBoundingClientRect();
+                if (topicsRect.top > window.innerHeight || topicsRect.bottom < 0) {
+                    scrollToTopics.style.display = 'block';
+                } else {
+                    scrollToTopics.style.display = 'none';
+                }
+            } else {
+                scrollToTopics.style.display = 'none';
+            }
+
+            // زر العودة للأعلى - يظهر عند التمرير لأسفل
+            if (window.pageYOffset > 300) {
+                scrollToTop.style.display = 'block';
+            } else {
+                scrollToTop.style.display = 'none';
+            }
+        });
+
+        // بدء تشغيل الواجهة
+        renderTopics();
+        updateLanguageDisplay();
+        addAudioButtonListeners();
+    </script>
+</body>
+</html>
